@@ -1,7 +1,7 @@
 :root {
   --bg: #f5f8ff;
   --text: #111111;
-  --card-bg: #fbfcff;
+  --card-bg: #d4daee;
   --item-bg: #f0f4fa;
   --control-bg: #e7edf6;
 }
@@ -10,8 +10,8 @@ html.dark {
   --bg: #344b71;
   --text: #ffffff;
   --card-bg: #566e91;
-  --item-bg: #707d92;
-  --control-bg: #859ab9;
+  --item-bg: #677a9c;
+  --control-bg: #7692bb;
 }
 
 body {
